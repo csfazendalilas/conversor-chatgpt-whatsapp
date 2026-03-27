@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor ChatGPT -> WhatsApp</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Conversor de texto para WhatsApp</h1>
+    <p class="subtitle">
+      Cole aqui o texto do ChatGPT e copie já no formato aceito pelo WhatsApp Web.
+    </p>
+
+    <section class="panel">
+      <label for="richInput">1) Cole o texto formatado aqui</label>
+      <div
+        id="richInput"
+        class="editor"
+        contenteditable="true"
+        spellcheck="false"
+        aria-label="Área de colagem com formatação"
+      ></div>
+      <small class="hint">
+        Dica: use <kbd>Cmd</kbd> + <kbd>V</kbd> para colar.
+      </small>
+    </section>
+
+    <section class="panel">
+      <label for="waOutput">2) Texto pronto para WhatsApp</label>
+      <textarea id="waOutput" rows="12" readonly></textarea>
+      <div class="actions">
+        <button id="copyBtn" type="button">Copiar texto convertido</button>
+        <button id="clearBtn" type="button" class="secondary">Limpar</button>
+      </div>
+      <small id="copyStatus" class="status" aria-live="polite"></small>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
